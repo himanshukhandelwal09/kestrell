@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Support",
+  "description": "AI-powered customer support and FAQ chatbot with contextual NLP intent classification, TF-IDF knowledge base retrieval, and SQLite interaction logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
